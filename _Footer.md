@@ -1,1 +1,1 @@
-# Wiring & Pinout
+![](connectors/black35.jpg)
