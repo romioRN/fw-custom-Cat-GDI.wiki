@@ -1,1 +1,1 @@
-![](https://github.com/romioRN/fw-custom-Cat-GDI/blob/main/connectors/white35.jpg)# Wiring & Pinout
+# Wiring & Pinout
