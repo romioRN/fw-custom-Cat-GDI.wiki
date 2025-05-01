@@ -1,0 +1,1 @@
+[Разъёьм 35 чёрный](https://github.com/romioRN/fw-custom-Cat-GDI/blob/main/pinouts/Proteus_black35/b35.jpg)
