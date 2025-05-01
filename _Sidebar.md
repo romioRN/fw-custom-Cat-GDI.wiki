@@ -1,1 +1,0 @@
-![uuu](pinouts/Proteus_black35/b35.jpg)
