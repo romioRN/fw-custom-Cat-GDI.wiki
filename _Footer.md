@@ -1,1 +1,1 @@
-![uuu](https://github.com/fluidicon.png)
+![uuu](firmware/config/boards/microrusefi/connectors/J2.jpg)![uuu](https://github.com/fluidicon.png)
