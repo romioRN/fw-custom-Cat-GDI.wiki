@@ -1,1 +1,1 @@
-<link rel="fluid-icon" href="https://github.com/fluidicon.png" title="GitHub">
+![uuu](https://github.com/fluidicon.png)
