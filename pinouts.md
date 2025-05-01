@@ -1,0 +1,1 @@
+[Разъёьм 35 чёрный](pinouts/Proteus_black35/index.html)
