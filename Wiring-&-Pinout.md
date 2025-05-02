@@ -1,1 +1,1 @@
-[connectors/black23 .jpg](uuuu)
+[Разъёьм 35 чёрный](pinouts/Cat-GDI/index.html)
