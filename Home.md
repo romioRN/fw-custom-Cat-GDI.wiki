@@ -1,3 +1,3 @@
 Welcome to the fw-custom-Cat-GDI wiki!
 
-[Разъёьм 35 чёрный 2](https://romiorn.github.io/fw-custom-Cat-GDI/index.html)
+[Интерактивной распиновка](https://romiorn.github.io/fw-custom-Cat-GDI/index.html)
