@@ -1,1 +1,1 @@
-[Разъёьм 35 чёрный](pinouts/Cat-GDI/index.html)
+### [Интерактивной распиновка](https://romiorn.github.io/fw-custom-Cat-GDI/index.html)
