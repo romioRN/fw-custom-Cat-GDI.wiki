@@ -1,1 +1,1 @@
-### [Интерактивной распиновка]()
+### [Интерактивной распиновка]((https://romiorn.github.io/fw-custom-Cat-GDI/index.html))
